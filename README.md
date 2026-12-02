@@ -17,9 +17,13 @@ Working at [Abstrato](https://abstrato.ventures) as an AI Engineer, enterprise A
 
 ### Featured: Sentinel
 
-An autonomous AI assistant that runs persistently on your machine. Monitors email and calendar, browses the web, maintains a layered memory stack (knowledge graph + vector store), executes scheduled jobs, and works on your codebase — all from the system tray.
+An autonomous AI assistant that runs persistently on your computer: a desktop app on Windows (Rust and Svelte) and a native app on macOS (SwiftUI). It monitors email and calendar, browses the web, keeps a layered memory (knowledge graph + vector store), runs scheduled jobs, and works on your codebase.
 
-Built on the Claude Agent SDK with MCP integrations for Google Workspace, browser automation, smart home control, and more.
+Built on the Claude Agent SDK, with MCP integrations for Google Workspace, browser automation, smart home control, and more.
+
+<img src="assets/sentinel-macos.png" alt="Sentinel on macOS, showing two versions of this README side by side" width="100%">
+
+<sub>Sentinel on macOS. The Windows client is the same app in Rust and Svelte.</sub>
 
 **[→ sentinel.guinacio.cv](https://sentinel.guinacio.cv)**
 
@@ -27,14 +31,11 @@ Built on the Claude Agent SDK with MCP integrations for Google Workspace, browse
 
 ### Selected work
 
-| Repo | What it does | |
-|---|---|---|
-| [langchain-mcp-client](https://github.com/guinacio/langchain-mcp-client) | Streamlit playground for MCP servers — connect OpenAI, Anthropic, Gemini, or Ollama to any MCP server | ![stars](https://img.shields.io/github/stars/guinacio/langchain-mcp-client?style=flat-square&color=ffd700&label=★) |
-| [mcp-google-workspace](https://github.com/guinacio/mcp-google-workspace) | Google Workspace as a single FastMCP server — Gmail, Calendar, Drive, Sheets, Docs, Forms, and more. Implements tools, resources, prompts, sampling, progress notifications, elicitation, and a built-in MCP App UI | ![stars](https://img.shields.io/github/stars/guinacio/mcp-google-workspace?style=flat-square&color=ffd700&label=★) |
-| [mcp-microsoft](https://github.com/guinacio/mcp-microsoft) | Microsoft 365 as a single FastMCP server — Mail, Calendar, OneDrive, SharePoint, Contacts, and Teams via Microsoft Graph, with multi-account profiles and an MCPB bundle for one-click Claude Desktop install | ![stars](https://img.shields.io/github/stars/guinacio/mcp-microsoft?style=flat-square&color=ffd700&label=★) |
-| [claude-image-gen](https://github.com/guinacio/claude-image-gen) | Gemini image generation as a Claude Code skill and Claude.ai MCP server | ![stars](https://img.shields.io/github/stars/guinacio/claude-image-gen?style=flat-square&color=ffd700&label=★) |
-| [better-memory-mcp](https://github.com/guinacio/better-memory-mcp) | Enhanced MCP memory with graph operations — observation search, relation filtering, neighbor traversal, path finding | ![stars](https://img.shields.io/github/stars/guinacio/better-memory-mcp?style=flat-square&color=ffd700&label=★) |
-| [srag-analytics](https://github.com/guinacio/srag-analytics) | Automated severe respiratory syndrome analytics with LangGraph agents on Brazilian public health data (DATASUS) | ![stars](https://img.shields.io/github/stars/guinacio/srag-analytics?style=flat-square&color=ffd700&label=★) |
+- [mcp-google-workspace](https://github.com/guinacio/mcp-google-workspace) — Google Workspace as a single FastMCP server: Gmail, Calendar, Drive, Sheets, Docs, Tasks, People, Forms and Slides, with resources, prompts, sampling, elicitation and a built-in MCP App UI. ![stars](https://img.shields.io/github/stars/guinacio/mcp-google-workspace?style=flat-square&color=ffd700&label=★)
+- [mcp-microsoft](https://github.com/guinacio/mcp-microsoft) — Microsoft 365 as a single FastMCP server: Mail, Calendar, OneDrive, SharePoint, Contacts and Teams through Microsoft Graph, with multi-account profiles and an MCPB bundle for one-click Claude Desktop install. ![stars](https://img.shields.io/github/stars/guinacio/mcp-microsoft?style=flat-square&color=ffd700&label=★)
+- [claude-image-gen](https://github.com/guinacio/claude-image-gen) — Image generation with Google Gemini or OpenAI (gpt-image-2), as a Claude Code skill and as a Claude.ai MCP server. ![stars](https://img.shields.io/github/stars/guinacio/claude-image-gen?style=flat-square&color=ffd700&label=★)
+- [better-memory-mcp](https://github.com/guinacio/better-memory-mcp) — MCP memory server with graph operations: observation search, relation filtering, neighbor traversal and path finding. A fork of the official memory server. ![stars](https://img.shields.io/github/stars/guinacio/better-memory-mcp?style=flat-square&color=ffd700&label=★)
+- [langchain-mcp-client](https://github.com/guinacio/langchain-mcp-client) — Streamlit playground for MCP servers: connect OpenAI, Anthropic, Gemini or Ollama to any MCP server. **Archived**, kept for reference. ![stars](https://img.shields.io/github/stars/guinacio/langchain-mcp-client?style=flat-square&color=ffd700&label=★)
 
 ---
 
