@@ -21,7 +21,11 @@ An autonomous AI assistant that runs persistently on your computer: a desktop ap
 
 Built on the Claude Agent SDK, with MCP integrations for Google Workspace, browser automation, smart home control, and more.
 
-<img src="assets/sentinel-macos.png" alt="Sentinel on macOS, showing two versions of this README side by side" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sentinel-macos-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sentinel-macos-light.png">
+  <img src="assets/sentinel-macos-light.png" alt="Sentinel on macOS, in a chat about editing this README, with two versions of it side by side" width="100%">
+</picture>
 
 <sub>Sentinel on macOS. The Windows client is the same app in Rust and Svelte.</sub>
 
