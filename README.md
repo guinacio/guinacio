@@ -19,7 +19,7 @@ Working at [Abstrato](https://abstrato.ventures) as an AI Engineer, enterprise A
 
 An autonomous AI assistant that runs persistently on your computer: a desktop app on Windows (Rust and Svelte) and a native app on macOS (SwiftUI). It monitors email and calendar, browses the web, keeps a layered memory (knowledge graph + vector store), runs scheduled jobs, and works on your codebase.
 
-Built on the Claude Agent SDK, with MCP integrations for Google Workspace, browser automation, smart home control, and more.
+Built on the Claude Agent SDK, and able to use any MCP integration, for example Google Workspace, browser automation or smart home control.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sentinel-macos-dark.png">
