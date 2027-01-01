@@ -35,7 +35,7 @@ Built on the Claude Agent SDK, and able to use any MCP integration, for example 
 
 ### Selected work
 
-- [claude-image-gen](https://github.com/guinacio/claude-image-gen) — Image generation with Google Gemini or OpenAI (gpt-image-2), as a Claude Code skill and as a Claude.ai MCP server. ![stars](https://img.shields.io/github/stars/guinacio/claude-image-gen?style=flat-square&color=ffd700&label=★)
+- [claude-image-gen](https://github.com/guinacio/claude-image-gen) — Generate images with Gemini or OpenAI from Claude Code or Claude Desktop (MCP). ![stars](https://img.shields.io/github/stars/guinacio/claude-image-gen?style=flat-square&color=ffd700&label=★)
 - [streamlit-mcp-playground](https://github.com/guinacio/streamlit-mcp-playground) — Try out MCP servers: run their tools by hand, read resources and prompts, or let a model use them and see every step. Python, Streamlit, FastMCP and LangChain. ![stars](https://img.shields.io/github/stars/guinacio/streamlit-mcp-playground?style=flat-square&color=ffd700&label=★)
 - [mcp-google-workspace](https://github.com/guinacio/mcp-google-workspace) — Google Workspace as a single FastMCP server: Gmail, Calendar, Drive, Sheets, Docs, Tasks, People, Forms and Slides, with resources, prompts, sampling, elicitation and a built-in MCP App UI.
 - [mcp-microsoft](https://github.com/guinacio/mcp-microsoft) — Microsoft 365 as a single FastMCP server: Mail, Calendar, OneDrive, SharePoint, Contacts and Teams through Microsoft Graph, with multi-account profiles and an MCPB bundle for one-click Claude Desktop install.
